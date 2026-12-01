@@ -5,9 +5,12 @@ edition = "2024"
 license = "MIT"
 
 [dependencies]
-# The pinned SDK's API crate, fetched into .horizon/sdk/ by any `cargo horizon-mod` command.
-horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+# The mod API of the craftorio/horizon checkout beside this one, the one the shipped game is built from.
+horizon-mod-api = { path = "../horizon/crates/horizon-mod-api" }
 
 [lints.rust]
 # `kit_local`: set for local builds by horizon-mods/.cargo/config.toml (see src/lib.rs).
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(kit_local)'] }
+
+# A mod is its own project, not a member of any workspace.
+[workspace]
