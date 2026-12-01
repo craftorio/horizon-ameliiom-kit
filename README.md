@@ -52,3 +52,7 @@ cargo horizon-mod build
 
 ## Licence
 MIT, see [LICENSE](LICENSE).
+
+## Craftorio fork
+
+This is the Craftorio fork of [ameliiom/kit](https://github.com/ameliiom/kit) 0.1.5 (remote `upstream`), the shared code that our fork of Jade needs. It builds against our Horizon fork (`craftorio/horizon`, commit in `HORIZON_COMMIT`). The code is the original's; only the pins, the Cargo target and the paths differ. The licence (MIT) and the credits stay as they are.
